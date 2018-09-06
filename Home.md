@@ -1,1 +1,1 @@
-Welcome to the ambiguous wiki!
+Right lads, what are up to?
